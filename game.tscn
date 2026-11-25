@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://crq1vpht50e67"]
+
+[ext_resource type="PackedScene" uid="uid://di101748g1fef" path="res://player.tscn" id="1_80nbo"]
+
+[sub_resource type="TileSet" id="TileSet_buc57"]
+
+[node name="Game" type="Node2D" unique_id=23026061]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=604015202]
+
+[node name="Player" parent="." unique_id=235618389 instance=ExtResource("1_80nbo")]
+position = Vector2(-1, 33)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1877285521]
+position = Vector2(-1, 53)
+zoom = Vector2(4, 4)
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1796480807]
+tile_set = SubResource("TileSet_buc57")
+format = 2
